@@ -178,3 +178,32 @@ Network Traffic: Data moving across a network.
 What I learned
 
 An IP address identifies a device, while a port helps identify a specific service on that device. Understanding ports is important for network analysis and cybersecurity.
+Lesson 48 – Firewalls
+
+A firewall is a security system that monitors and controls incoming and outgoing network traffic. It follows predefined rules to decide which connections are allowed and which should be blocked.
+
+A firewall can check IP addresses, ports and protocols. Its main purpose is to prevent unauthorized access to a network or device.
+
+There are different types of firewalls. Packet filtering checks individual packets. Stateful inspection tracks active connections. Application-level firewalls inspect traffic at the application layer.
+
+Inbound traffic means data coming into a network. Outbound traffic means data leaving a network.
+
+A firewall is different from antivirus software. A firewall controls network traffic, while antivirus software detects and helps remove malicious software.
+
+Important terms: Firewall, Network Traffic, Rule, Packet Filtering, Stateful Inspection, Inbound Traffic, Outbound Traffic, Unauthorized Access.
+
+Lesson – IDS and IPS
+
+IDS stands for Intrusion Detection System. It monitors network traffic or system activity to detect suspicious behavior. When it finds something unusual, it sends an alert to the security team.
+
+IPS stands for Intrusion Prevention System. It also monitors suspicious activity, but it can take action to stop or block potential threats.
+
+There are two common detection methods.
+
+Signature-based detection looks for known patterns of attacks. It is useful for identifying threats that have already been discovered.
+
+Anomaly-based detection looks for unusual behavior compared to normal activity. For example, if a device suddenly starts sending an unusually large amount of network traffic, the system may detect it as suspicious.
+
+The main difference is that IDS detects and alerts, while IPS can detect and prevent threats.
+
+Important terms: Intrusion, Detection, Prevention, Alert, Signature, Anomaly, False Positive.
