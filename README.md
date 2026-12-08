@@ -109,3 +109,72 @@ Status: In Progress
 Main topic: DNS Resolution
 Learned: DNS Components, DNS Records, DNS Security
 Practical tools: nslookup
+ Network Ports
+
+What is a port?
+
+A port is a number used to identify a specific service or application on a device. An IP address identifies the device, while a port helps direct communication to the correct service.
+
+For example, when we visit a website, our browser connects to a server using a specific port.
+
+Port number ranges
+
+Port numbers range from 0 to 65535.
+
+0-1023 are Well-Known Ports.
+
+1024-49151 are Registered Ports.
+
+49152-65535 are Dynamic or Private Ports.
+
+Common ports
+
+Port 21 - FTP - File Transfer
+
+Port 22 - SSH - Secure Remote Access
+
+Port 23 - Telnet - Remote Access
+
+Port 25 - SMTP - Sending Emails
+
+Port 53 - DNS - Domain Name Resolution
+
+Port 80 - HTTP - Web Communication
+
+Port 110 - POP3 - Email Retrieval
+
+Port 143 - IMAP - Email Management
+
+Port 443 - HTTPS - Secure Web Communication
+
+Port 3306 - MySQL - Database Communication
+
+Port states
+
+Open means a service is listening on the port and can accept connections.
+
+Closed means no service is listening on the port.
+
+Filtered means a firewall or network filter prevents us from determining the port state.
+
+Port scanning
+
+Port scanning is the process of checking ports on a system to identify their states and discover available services.
+
+Nmap (Network Mapper) is a tool used for network discovery and port scanning.
+
+Important terms
+
+Port Number: A number used to identify a communication endpoint.
+
+Service: A program that provides a specific function.
+
+Listening: Waiting for incoming connections.
+
+Firewall: A security system that controls network traffic.
+
+Network Traffic: Data moving across a network.
+
+What I learned
+
+An IP address identifies a device, while a port helps identify a specific service on that device. Understanding ports is important for network analysis and cybersecurity.
