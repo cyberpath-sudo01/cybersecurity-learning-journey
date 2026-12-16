@@ -207,3 +207,56 @@ Anomaly-based detection looks for unusual behavior compared to normal activity. 
 The main difference is that IDS detects and alerts, while IPS can detect and prevent threats.
 
 Important terms: Intrusion, Detection, Prevention, Alert, Signature, Anomaly, False Positive.
+VPN (Virtual Private Network)
+
+What is VPN?
+
+VPN stands for Virtual Private Network. It creates an encrypted connection between a user's device and a VPN server.
+
+It helps protect internet traffic and adds an extra layer of privacy.
+
+How does it work?
+
+When a VPN is enabled, internet traffic passes through a VPN server.
+
+The connection is encrypted, making it harder for unauthorized people on the network to read the transmitted data.
+
+Main Purposes
+
+- Protecting data on public Wi-Fi.
+- Adding privacy to internet connections.
+- Masking the user's IP address from some online services.
+- Providing secure remote access to private networks.
+
+Types of VPN
+
+1. Remote Access VPN
+
+Allows individual users to securely connect to a private network from another location.
+
+2. Site-to-Site VPN
+
+Connects two or more networks securely, often used by organizations with multiple offices.
+
+Important Terminology
+
+- Encryption: Converting readable data into an unreadable format.
+- VPN Server: A server that handles VPN connections.
+- VPN Tunnel: An encrypted connection between endpoints.
+- ISP: Internet Service Provider.
+- IP Address: An address used to identify a device on a network.
+- Remote Access: Connecting to a network from a different location.
+
+Limitations
+
+VPN does not provide complete protection against cyber threats.
+
+It does not automatically prevent:
+
+- Phishing attacks.
+- Malware infections.
+- Weak password attacks.
+
+Key Takeaway
+
+VPN improves connection privacy and protects data through encryption, but it is only one part of cybersecurity.
