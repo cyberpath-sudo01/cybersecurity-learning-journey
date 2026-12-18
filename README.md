@@ -260,3 +260,57 @@ It does not automatically prevent:
 Key Takeaway
 
 VPN improves connection privacy and protects data through encryption, but it is only one part of cybersecurity.
+Lesson 51 — Cryptography
+
+What is Cryptography?
+
+Cryptography is the science of protecting information through encryption and other security techniques.
+
+Its main goals are confidentiality, integrity and authenticity.
+
+Main Concepts
+
+- Plaintext: Original readable data.
+- Ciphertext: Encrypted data.
+- Encryption: Converting readable data into encrypted form.
+- Decryption: Returning encrypted data to its original readable form.
+- Key: A value used in encryption or decryption.
+- Cipher: An algorithm used for encryption and decryption.
+- Hashing: Converting data into a fixed-length hash value.
+
+Types of Cryptography
+
+1. Symmetric Encryption
+
+Uses the same secret key for encryption and decryption.
+
+2. Asymmetric Encryption
+
+Uses two different keys:
+
+- Public Key
+- Private Key
+
+The public key can be shared, while the private key must remain secret.
+
+3. Hashing
+
+Produces a hash value from input data.
+
+- The same input produces the same hash with the same algorithm.
+- A small change in input can produce a different hash.
+- Hashing is designed to be one-way.
+
+Applications
+
+- HTTPS
+- Password Storage
+- Digital Signatures
+- Secure Messaging
+- Data Protection
+
+Key Takeaway
+
+Cryptography protects information and helps maintain data security.
+
+Encryption protects data through encoding, decryption restores it, and hashing creates a fixed-length representation of data.
