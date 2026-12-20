@@ -314,3 +314,56 @@ Key Takeaway
 Cryptography protects information and helps maintain data security.
 
 Encryption protects data through encoding, decryption restores it, and hashing creates a fixed-length representation of data.
+Proxy Server
+
+What is a Proxy Server?
+
+A Proxy Server is an intermediary server between a user and the internet. It receives requests from users and forwards them to destination servers.
+
+How Does It Work?
+
+User → Proxy Server → Website
+
+The response travels back through the proxy server to the user.
+
+Main Functions
+
+- IP Masking: Can hide the user's real IP address from the destination website.
+- Filtering: Controls access to specific websites.
+- Caching: Stores frequently accessed data to improve loading speed.
+- Monitoring: Helps organizations monitor network traffic.
+
+Types of Proxy Servers
+
+1. Forward Proxy
+
+Acts on behalf of clients and forwards their requests to the internet.
+
+2. Reverse Proxy
+
+Receives incoming requests and forwards them to the appropriate backend servers.
+
+Proxy vs VPN
+
+- Proxy acts as an intermediary.
+- VPN creates an encrypted connection.
+- A proxy does not necessarily encrypt traffic.
+- VPN usually protects network traffic across the device.
+
+Important Security Note
+
+Not all proxy servers are trustworthy. An untrusted proxy may monitor user traffic or expose sensitive information.
+
+Key Terms
+
+- Proxy Server
+- Forward Proxy
+- Reverse Proxy
+- IP Masking
+- Caching
+- Filtering
+- Monitoring
+
+Conclusion
+
+Proxy servers help manage internet traffic, improve performance and control access to online resources. They are commonly used in networking and cybersecurity.
